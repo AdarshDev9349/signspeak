@@ -20,6 +20,10 @@
 # production
 /build
 
+# SignSpeak local DB
+signspeak.db
+.tmp-handsign/
+
 # misc
 .DS_Store
 *.pem
